@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: mhtcet-mock-test
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: python -m py_compile server.py
+    startCommand: python server.py --host 0.0.0.0
+    autoDeployTrigger: commit
